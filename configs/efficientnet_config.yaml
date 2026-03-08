@@ -1,0 +1,12 @@
+model:
+  type: efficientnet
+  weights_path: models/efficientnet_model.h5
+  input_size: 224
+  num_classes: 29
+
+inference:
+  smoothing_window: 15
+
+preprocessing:
+  normalize: false
+  use_model_preprocessing: true

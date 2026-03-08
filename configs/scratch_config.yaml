@@ -1,0 +1,12 @@
+model:
+  type: scratch
+  weights_path: models/scratch_model.h5
+  input_size: 128
+  num_classes: 29
+
+inference:
+  smoothing_window: 15
+
+preprocessing:
+  normalize: true
+  use_model_preprocessing: false

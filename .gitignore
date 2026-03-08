@@ -23,3 +23,6 @@ logs/
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Dataset
+ASL_Alphabet_Dataset/
