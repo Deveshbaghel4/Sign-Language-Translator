@@ -10,3 +10,8 @@ inference:
 preprocessing:
   normalize: true
   use_model_preprocessing: false
+
+training:
+  batch_size: 32
+  epochs: 25
+  early_stopping: 5
